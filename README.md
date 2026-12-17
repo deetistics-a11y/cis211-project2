@@ -1,31 +1,43 @@
-# Project #2 — Replace with your fictional business name
+# Project #2 — Elite Kicks Sneaker Store
 
-This repository contains a fictional student demonstration, not an operating business.
+## Purpose and Audience
 
-## Purpose and audience
-TODO: Explain the business and the people the site is designed to help.
+Elite Kicks is a fictional sneaker store created for people who enjoy fashion, sports, and comfortable footwear. The website helps customers explore different sneaker styles for everyday activities, basketball, running, and streetwear.
+
+The target audience includes sneaker lovers, athletes, students, and people looking for stylish and comfortable shoes.
 
 ## Pages
-- `index.html`: TODO
-- `products.html`: TODO
-- `about.html`: TODO
-- `contact.html`: TODO
 
-## Live site
-TODO: Add your GitHub Pages site address after publishing.
+- **index.html — Home Page:** Introduces Elite Kicks, welcomes visitors, and explains why customers should shop with the store.
+- **products.html — Products Page:** Displays the sneaker collection, including product names, sample prices, descriptions, and features.
+- **about.html — About Page:** Explains the store's story, values, benefits, and sneaker care tips.
+- **contact.html — Contact Page:** Displays fictional store hours and a customer inquiry demonstration form.
 
-## Assets and credits
-The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
-TODO: Identify any additional permitted sources you actually use.
+## JavaScript Features
 
-## Demo form limitation
-The form uses a supplied helper to prevent submission. It validates locally, but does
-not send a message or store the entered values. Use fictional test data only.
+The website includes two JavaScript features created in script.js:
 
-Do not put student IDs, home addresses, real customer details, passwords, or private
-assignment reports in this public repository.
+1. **Welcome Message:** Visitors can click the main page heading to see a welcome message.
+2. **Navigation Highlight:** Clicking a navigation link makes that link bold to highlight the selection.
 
-## Development phases
-Start with HTML in this repository; add styles.css and two student-written features
-in script.js during later lessons. The HTML workshop is ungraded support, not a
-separate site or submission. The final Project #2 guide controls requirements.
+## Live Site
+
+https://deetistics-a11y.github.io/cis211-project2/
+
+## Assets and Credits
+
+- The SVG illustrations and original demonstration materials were supplied with the course materials.
+- The website uses HTML, CSS, and JavaScript.
+- The sneaker care section includes a link to Nike's shoe cleaning guide.
+
+## Demo Form Limitation
+
+The contact form is for demonstration purposes only. It checks information entered by visitors but does not send messages or store customer information. Only fictional information should be used.
+
+## Development
+
+The website was developed using HTML, CSS, and JavaScript. It includes four connected pages, navigation links, product information, and interactive JavaScript features.
+
+**Business Name:** Elite Kicks Sneaker Store
+
+**Project:** CIS 211 — Project #2
