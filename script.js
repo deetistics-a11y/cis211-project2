@@ -1,7 +1,7 @@
 // Elite Kicks interactive features
 
 document.addEventListener("DOMContentLoaded", function () {
-
+alert("JavaScript is connected!");
     // Feature 1: Welcome message
     const welcomeHeading = document.querySelector("header h1");
 
