@@ -2,9 +2,9 @@
 
 ## Purpose and Audience
 
-Elite Kicks is a fictional sneaker store created for people who enjoy fashion, sports, and comfortable footwear. The website helps customers explore different sneaker styles for everyday activities, basketball, running, and streetwear.
+Elite Kicks is a fictional sneaker store created for people who enjoy fashion, sports, and comfortable footwear. The website helps customers explore different sneaker styles for everyday activities like playing basketball, running, and streetwear.
 
-The target audience includes sneaker lovers, athletes, students, and people looking for stylish and comfortable shoes.
+The target audience are sneaker lovers and athletes. Students and people looking for stylish and comfortable shoes.
 
 ## Pages
 
