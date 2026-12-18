@@ -40,6 +40,7 @@ if (searchInput) {
         });
     });
 
+}
     // Feature 4: Back to Top button
     const backToTopButton = document.createElement("button");
 
