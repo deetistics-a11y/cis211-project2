@@ -70,4 +70,4 @@ if (searchInput) {
             behavior: "smooth"
         });
     });
-}
+});
