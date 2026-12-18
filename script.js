@@ -25,3 +25,19 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+// Feature 3: Search sneakers
+const searchInput = document.getElementById("sneakerSearch");
+const searchMessage = document.getElementById("searchMessage");
+const products = document.querySelectorAll("article");
+
+if (searchInput) {
+    searchInput.addEventListener("input", function () {
+        const searchText = searchInput.value.toLowerCase();
+
+        products.forEach(function (product) {
+            const sneakerName = product.querySelector("h3").textContent.toLowerCase();
+
+            product.style.display = sneakerName.includes(searchText) ? "" : "none";
+        });
+    });
+}
