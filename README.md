@@ -15,11 +15,12 @@ The target audience are sneaker lovers and athletes. Students and people looking
 
 ## JavaScript Features
 
-The website includes two JavaScript features created in script.js:
+The website includes four JavaScript features created in script.js:
 
 1. **Welcome Message:** Visitors can click the main page heading to see a welcome message.
 2. **Navigation Highlight:** Clicking a navigation link makes that link bold to highlight the selection.
-
+- Sneaker Search — explain that visitors can search for sneakers by name.
+- Back to Top — explain that visitors can return to the top of the page.
 ## Live Site
 
 https://deetistics-a11y.github.io/cis211-project2/
