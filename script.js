@@ -24,7 +24,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
-});
 // Feature 3: Search sneakers
 const searchInput = document.getElementById("sneakerSearch");
 const searchMessage = document.getElementById("searchMessage");
