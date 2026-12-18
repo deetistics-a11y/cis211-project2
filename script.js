@@ -39,8 +39,8 @@ if (searchInput) {
             product.style.display = sneakerName.includes(searchText) ? "" : "none";
         });
     });
-
 }
+
     // Feature 4: Back to Top button
     const backToTopButton = document.createElement("button");
 
